@@ -1,0 +1,66 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: var(--spacing-4);
+  width: 100%;
+}
+
+.wrapper {
+  position: relative;
+  border: 1px solid var(--color-border-dark);
+  border-radius: var(--radius-md);
+  background-color: var(--color-bg-main);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.input {
+  width: 100%;
+  padding: 1rem 0.875rem 0.5rem;
+  border: none;
+  background: transparent;
+  color: var(--color-text-main);
+  font-family: var(--font-family-body);
+  font-size: var(--font-size-base);
+  height: 3.25rem;
+}
+
+.label {
+  position: absolute;
+  left: 0.875rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-muted);
+  transition: all var(--transition-fast);
+  pointer-events: none;
+  font-size: var(--font-size-base);
+}
+
+/* Floating label effect when focused or has value */
+.focused .label,
+.hasValue .label,
+.input:not(:placeholder-shown) ~ .label {
+  top: 0.5rem;
+  transform: translateY(0) scale(0.75);
+  transform-origin: left top;
+  color: var(--color-secondary);
+}
+
+.focused {
+  border-color: var(--color-secondary);
+  box-shadow: 0 0 0 3px rgba(61, 124, 201, 0.15);
+}
+
+.error {
+  border-color: var(--color-error);
+}
+
+.error .label {
+  color: var(--color-error);
+}
+
+.errorMessage {
+  color: var(--color-error);
+  font-size: var(--font-size-xs);
+  margin-top: var(--spacing-1);
+  font-weight: 500;
+}

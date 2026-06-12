@@ -1,0 +1,25 @@
+.container {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.starsWrapper {
+  display: flex;
+  align-items: center;
+}
+
+.star {
+  color: #FFB800; /* Star Gold */
+}
+
+.empty {
+  color: var(--color-border-dark);
+}
+
+.label {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-text-main);
+  line-height: 1;
+}

@@ -1,0 +1,125 @@
+.sectionHeader {
+  text-align: center;
+  margin-bottom: var(--spacing-12);
+}
+
+.sectionHeader h2 {
+  font-size: var(--font-size-3xl);
+  font-family: var(--font-family-title);
+  margin-bottom: var(--spacing-2);
+}
+
+.carouselWrapper {
+  display: flex;
+  overflow-x: auto;
+  gap: var(--spacing-6);
+  scroll-snap-type: x mandatory;
+  padding-bottom: var(--spacing-8);
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+}
+
+.carouselItem {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+}
+
+@media (min-width: 640px) {
+  .carouselItem {
+    flex: 0 0 calc(50% - var(--spacing-4));
+  }
+}
+
+@media (min-width: 1024px) {
+  .carouselItem {
+    flex: 0 0 calc(33.333% - var(--spacing-4));
+  }
+}
+
+.treatmentCard {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-4);
+}
+
+.categoryName {
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-text-light);
+  letter-spacing: 0.5px;
+}
+
+.treatmentCard h3 {
+  font-size: var(--font-size-xl);
+  margin-bottom: var(--spacing-3);
+  color: var(--color-primary);
+  font-family: var(--font-family-title);
+  line-height: 1.3;
+}
+
+.overviewText {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  margin-bottom: var(--spacing-6);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.costAndAction {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: auto;
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--spacing-4);
+}
+
+.costInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.costLabel {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--color-text-light);
+}
+
+.costRange {
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.learnMoreLink {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-1);
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  color: var(--color-secondary);
+}
+
+.learnMoreLink:hover {
+  color: var(--color-primary);
+}
+
+.learnMoreLink svg {
+  transition: transform var(--transition-fast);
+}
+
+.learnMoreLink:hover svg {
+  transform: translateX(3px);
+}

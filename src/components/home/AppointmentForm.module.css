@@ -1,0 +1,70 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.phoneField {
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.phonePrefix {
+  position: absolute;
+  left: 0.875rem;
+  top: 1.05rem; /* Perfect alignment with Input padding */
+  font-weight: 700;
+  color: var(--color-secondary);
+  z-index: 10;
+  pointer-events: none;
+  font-size: var(--font-size-base);
+}
+
+/* Override input padding inside phone field to account for prefix width */
+.phoneField :global(input) {
+  padding-left: 2.75rem !important;
+}
+
+.submitBtn {
+  margin-top: var(--spacing-2);
+  width: 100%;
+}
+
+.apiError {
+  background-color: var(--color-error-light);
+  color: var(--color-error);
+  padding: var(--spacing-3);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: var(--spacing-4);
+}
+
+.successWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--spacing-8) 0;
+  animation: fadeIn var(--transition-fast) forwards;
+}
+
+.successWrapper h4 {
+  margin-top: var(--spacing-4);
+  font-size: var(--font-size-xl);
+  color: var(--color-success);
+}
+
+.successWrapper p {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  margin-bottom: var(--spacing-6);
+  max-width: 20rem;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
